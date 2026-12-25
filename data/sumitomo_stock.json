@@ -8770,9 +8770,15 @@
       "close": 1559.0,
       "raw_close": 1559.0,
       "adjusted": true
+    },
+    {
+      "date": "20261225",
+      "close": 1529.5,
+      "raw_close": 1529.5,
+      "adjusted": true
     }
   ],
   "provider": "yahoo_jp",
-  "updated_at": "2026-12-25T06:36:45+00:00",
+  "updated_at": "2026-12-25T09:28:56+00:00",
   "adjusted": true
 }
