@@ -14067,7 +14067,7 @@
       }
     }
   },
-  "updated_at": "2026-12-31T00:13:38+00:00",
+  "updated_at": "2027-01-01T00:15:20+00:00",
   "source": "UN Comtrade (일본 재무성 관세국 신고자료 재배포)",
   "source_url": "https://comtradeapi.un.org",
   "reporter": "Japan (392)",
@@ -14079,5 +14079,5 @@
     "first_month": "2021-01",
     "last_month": "2026-10"
   },
-  "pending_months": 2
+  "pending_months": 3
 }
